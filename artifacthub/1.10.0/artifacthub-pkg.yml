@@ -1,0 +1,14 @@
+version: 1.10.0
+name: k8s-gateway
+displayName: k8s_gateway
+createdAt: 2026-11-27T00:00:00Z
+description: CoreDNS plugin to resolve all types of external Kubernetes resources
+license: Apache-2.0
+homeURL: https://codeberg.org/k8s-gateway/k8s_gateway
+keywords:
+  - coredns
+  - dns
+  - kubernetes
+links:
+  - name: source
+    url: https://codeberg.org/k8s-gateway/k8s_gateway
